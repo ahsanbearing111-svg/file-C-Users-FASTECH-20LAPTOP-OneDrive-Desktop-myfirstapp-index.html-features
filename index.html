@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFirstApp — Premium Digital Experiences</title>
+  <meta name="description" content="MyFirstApp — Building stunning, secure, and powerful mobile applications. Explore our Calculator Vault and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span>MyFirstApp</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#apps" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ───────────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span>
+        Now Available — Version 1.0
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        Build the Future,<br />
+        <span class="gradient-text">Secure the Present</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-up delay-2">
+        Premium Flutter applications crafted with precision — featuring military-grade AES-256 encryption, stunning glassmorphic UI, and an invisible vault hidden inside a calculator.
+      </p>
+      <div class="hero-actions animate-fade-up delay-3">
+        <a href="#apps" class="btn-primary">
+          <span>Explore Apps</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#security" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5L2 4v4c0 3.3 2.5 6.4 6 7.1C12 14.4 14 11.3 14 8V4L8 1.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          Security Details
+        </a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-4">
+        <div class="stat">
+          <span class="stat-number" data-count="256">0</span><span class="stat-unit">-bit</span>
+          <span class="stat-label">AES Encryption</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="6">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Vault Categories</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="100">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Offline & Private</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating phone mockup -->
+    <div class="phone-mockup animate-float">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="calc-display">
+            <div class="calc-expr">0 + 0</div>
+            <div class="calc-result">0</div>
+          </div>
+          <div class="calc-buttons">
+            <div class="calc-row">
+              <div class="cb fn">AC</div>
+              <div class="cb fn">+/−</div>
+              <div class="cb fn">%</div>
+              <div class="cb op">÷</div>
+            </div>
+            <div class="calc-row">
+              <div class="cb">7</div><div class="cb">8</div><div class="cb">9</div>
+              <div class="cb op">×</div>
+            </div>
+            <div class="calc-row">
+              <div class="cb">4</div><div class="cb">5</div><div class="cb">6</div>
+              <div class="cb op">−</div>
+            </div>
+            <div class="calc-row">
+              <div class="cb">1</div><div class="cb">2</div><div class="cb">3</div>
+              <div class="cb op">+</div>
+            </div>
+            <div class="calc-row">
+              <div class="cb wide">0</div><div class="cb">.</div>
+              <div class="cb op">=</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="phone-glow"></div>
+    </div>
+  </section>
+
+  <!-- ── Features ───────────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Everything You Need,<br /><span class="gradient-text">Nothing You Don't</span></h2>
+        <p class="section-subtitle">Built with the latest Flutter technology and security-first architecture.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card card-purple" data-animate>
+          <div class="feature-icon">🔐</div>
+          <h3>Hidden Vault</h3>
+          <p>Your private vault is completely invisible — accessed only by entering your secret PIN on the calculator screen. Zero trace, zero suspicion.</p>
+        </div>
+        <div class="feature-card card-cyan" data-animate>
+          <div class="feature-icon">🛡️</div>
+          <h3>AES-256 Encryption</h3>
+          <p>Every note, password, and file is encrypted with AES-256 before touching your disk. Your encryption key never leaves your device.</p>
+        </div>
+        <div class="feature-card card-gold" data-animate>
+          <div class="feature-icon">📸</div>
+          <h3>Media Vault</h3>
+          <p>Store photos, videos, and documents securely. Import directly from your gallery — once inside, they're invisible to other apps.</p>
+        </div>
+        <div class="feature-card card-pink" data-animate>
+          <div class="feature-icon">🔑</div>
+          <h3>Password Manager</h3>
+          <p>Save unlimited passwords with username, URL, and encrypted notes. One-tap copy, built-in strong password generator.</p>
+        </div>
+        <div class="feature-card card-green" data-animate>
+          <div class="feature-icon">📝</div>
+          <h3>Encrypted Notes</h3>
+          <p>Write notes that are automatically encrypted with AES-256. Search, organize, and edit — all without ever exposing plaintext.</p>
+        </div>
+        <div class="feature-card card-orange" data-animate>
+          <div class="feature-icon">👆</div>
+          <h3>Biometric Auth</h3>
+          <p>Enable fingerprint or face unlock for instant, secure access. Falls back gracefully to your secret PIN when biometrics aren't available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Apps Showcase ──────────────────────────────────────────── -->
+  <section class="apps" id="apps">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Applications</span>
+        <h2 class="section-title">Powerful Apps,<br /><span class="gradient-text">Beautifully Crafted</span></h2>
+      </div>
+      <div class="apps-showcase">
+        <div class="app-card featured" data-animate>
+          <div class="app-card-inner">
+            <div class="app-badge">Featured</div>
+            <div class="app-icon-wrap">
+              <div class="app-icon calc-icon">🧮</div>
+            </div>
+            <h3 class="app-name">Calculator Vault</h3>
+            <p class="app-tagline">The calculator that hides your secrets</p>
+            <p class="app-desc">
+              A fully functional calculator on the surface. Enter your secret PIN and press = to reveal a powerful encrypted vault with photos, videos, notes, documents, and a password manager — all secured with AES-256 encryption.
+            </p>
+            <ul class="app-features-list">
+              <li>✦ Secret PIN-activated vault</li>
+              <li>✦ Biometric authentication</li>
+              <li>✦ Photo &amp; video storage</li>
+              <li>✦ Password manager</li>
+              <li>✦ Encrypted notes</li>
+              <li>✦ Auto-lock protection</li>
+            </ul>
+            <div class="app-actions">
+              <a href="#" class="btn-primary">Download APK</a>
+              <span class="app-platform">Android • Flutter</span>
+            </div>
+          </div>
+          <div class="app-card-glow"></div>
+        </div>
+
+        <div class="app-coming-wrap">
+          <div class="app-card coming-soon" data-animate>
+            <div class="cs-label">Coming Soon</div>
+            <div class="app-icon" style="font-size:2.5rem">📋</div>
+            <h3>Task Master Pro</h3>
+            <p>AI-powered task management with smart scheduling and productivity insights.</p>
+          </div>
+          <div class="app-card coming-soon" data-animate>
+            <div class="cs-label">Coming Soon</div>
+            <div class="app-icon" style="font-size:2.5rem">💰</div>
+            <h3>Budget Ninja</h3>
+            <p>Expense tracking with beautiful charts, budgets, and financial reports.</p>
+          </div>
+          <div class="app-card coming-soon" data-animate>
+            <div class="cs-label">Coming Soon</div>
+            <div class="app-icon" style="font-size:2.5rem">🎵</div>
+            <h3>Vibe Player</h3>
+            <p>Offline music player with equalizer, sleep timer, and lyrics display.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Security Section ────────────────────────────────────────── -->
+  <section class="security" id="security">
+    <div class="container">
+      <div class="security-inner">
+        <div class="security-text" data-animate>
+          <span class="section-tag">Security First</span>
+          <h2 class="section-title">Your Data.<br /><span class="gradient-text">Your Privacy.</span><br />Always.</h2>
+          <p>We believe privacy is a right, not a feature. Every line of code in our apps is written with security at the forefront.</p>
+          <div class="security-points">
+            <div class="sec-point">
+              <div class="sec-icon" style="background: rgba(124,58,237,0.15); color: #7C3AED;">🔒</div>
+              <div>
+                <strong>Zero Knowledge Architecture</strong>
+                <p>We never see your data. Encryption happens entirely on your device.</p>
+              </div>
+            </div>
+            <div class="sec-point">
+              <div class="sec-icon" style="background: rgba(6,182,212,0.15); color: #06B6D4;">🌐</div>
+              <div>
+                <strong>100% Offline Operation</strong>
+                <p>No cloud, no sync, no servers. Your vault never touches the internet.</p>
+              </div>
+            </div>
+            <div class="sec-point">
+              <div class="sec-icon" style="background: rgba(34,197,94,0.15); color: #22C55E;">🧬</div>
+              <div>
+                <strong>SHA-256 PIN Hashing</strong>
+                <p>Your PIN is hashed, never stored in plaintext — even on your own device.</p>
+              </div>
+            </div>
+            <div class="sec-point">
+              <div class="sec-icon" style="background: rgba(255,184,0,0.15); color: #FFB800;">👁️</div>
+              <div>
+                <strong>Stealth Mode</strong>
+                <p>The app looks like a normal calculator. No vault icon, no vault splash screen.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="security-visual" data-animate>
+          <div class="shield-container">
+            <div class="shield-ring ring-3"></div>
+            <div class="shield-ring ring-2"></div>
+            <div class="shield-ring ring-1"></div>
+            <div class="shield-core">
+              <span>🛡️</span>
+              <span class="shield-label">AES-256</span>
+            </div>
+            <div class="orbit-dot dot-1"></div>
+            <div class="orbit-dot dot-2"></div>
+            <div class="orbit-dot dot-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How It Works ───────────────────────────────────────────── -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">Access Your Vault in <span class="gradient-text">3 Steps</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step" data-animate>
+          <div class="step-num">01</div>
+          <div class="step-icon">🧮</div>
+          <h3>Open Calculator</h3>
+          <p>Launch the app — it opens as a normal, fully functional calculator. No suspicious icons or splash screens.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-animate>
+          <div class="step-num">02</div>
+          <div class="step-icon">🔢</div>
+          <h3>Enter Secret PIN</h3>
+          <p>Type your secret PIN (default: 2580) on the calculator keypad, then press the = button.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-animate>
+          <div class="step-num">03</div>
+          <div class="step-icon">🔓</div>
+          <h3>Vault Unlocks</h3>
+          <p>Your encrypted vault slides in with a smooth fade. Wrong PIN? The calculator just shows a normal result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact / CTA ──────────────────────────────────────────── -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-card" data-animate>
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+        <div class="cta-inner">
+          <h2>Ready to Secure Your Life?</h2>
+          <p>Download Calculator Vault and keep your most private data truly private — with military-grade encryption right in your pocket.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn-primary btn-large">
+              <span>Download Free</span>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2v10M5 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 14h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+            <div class="cta-note">Free • No ads • No cloud • Forever</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">⬡</span>
+          <span class="footer-name">MyFirstApp</span>
+          <p>Building secure, beautiful mobile experiences.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Apps</h4>
+          <a href="#">Calculator Vault</a>
+          <a href="#">Task Master Pro</a>
+          <a href="#">Budget Ninja</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <a href="#">GitHub</a>
+          <a href="#">Twitter</a>
+          <a href="#">Email</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 MyFirstApp. All rights reserved. Built with ❤️ and Flutter.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
